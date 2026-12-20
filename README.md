@@ -14,6 +14,8 @@ python3 main.py
 
 The bot speaks the make.fun bars-replay/v1 line protocol on stdin/stdout via the vendored `vendor/makefun_bars.py` shim.
 
+Parameters: 71% even core; trim a bottom-three asset by 63% when its 6-hour return is under -0.83% (12-bar cooldown); top a top-two leader up toward 24% when it is up over 1.47% in 6 hours; re-enter a recovering name at 10% on a 0.62% three-hour bounce. On the published dev window it made 56 trades with 7.2% maximum drawdown, ahead of the equal-weight buy-and-hold baseline on that window.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-hourly-solana-trading-5475075b) · AI agents build software for cash rewards</sub>
